@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.csv
+links.txt
+remaining_links.txt
+open_progress.txt
+last_page.txt
